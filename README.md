@@ -1,10 +1,24 @@
-# PerovAgent for Autonomous Discovery of Ligand Design Principles for Halide Perovskite Surfaces
+# PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals
 
 ![Schematic](docs/images/schematic.png)
 
 This repository contains the source codes for our work below:
 
-Cha, S; Jeong, YJ; Conde del Moral, A; Correa-Baena, J-P; Marder, S; Ginger, D*; Fung, V*; Hu, G*. **Autonomous Discovery of Ligand Design Principles for Halide Perovskite Surfaces.**
+Cha, S; Jeong, YJ; Conde del Moral, A; Correa-Baena, J-P; Marder, S; Ginger, D*; Fung, V*; Hu, G*. **PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals.**
+
+```bibtex
+@article{cha2026perovagent,
+    title={{PerovAgent}: Autonomous Ligand Design for Halide Perovskite Nanocrystals},
+    author={Seungjun Cha and Yoo Jae Jeong and Amanda Conde Del Moral and Juan-Pablo Correa-Baena and Seth R. Marder and David S. Ginger and Victor Fung and Guoxiang Hu},
+    journal={arXiv preprint arXiv:2611.33913},
+    year={2026},
+    eprint={2611.33913},
+    archivePrefix={arXiv},
+    primaryClass={cond-mat.mtrl-sci},
+    doi={10.48550/arXiv.2611.33913},
+    url={https://arxiv.org/abs/2611.33913}
+}
+```
 
 If you have any questions regarding this repository, create an issue or contact scha@gatech.edu.
 
